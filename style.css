@@ -1,0 +1,23 @@
+h1{
+background-color: #ebbdac;
+display: flex;
+justify-content: space-evenly
+}
+nav{
+    background-color: #ebbdac;
+    justify-content: space-around;
+    display: flex;
+    border: 1px solid black;
+    
+}
+article{
+    background-color: #ebbdac;
+    justify-content:right;
+    display: flex;
+}
+footer{
+background-color: #ebbdac;
+display: flex;
+justify-content: center;
+border: 1px solid black;
+}
